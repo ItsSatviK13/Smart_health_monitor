@@ -1,0 +1,5 @@
+.env 
+.venv
+error.log
+__pycache__
+
